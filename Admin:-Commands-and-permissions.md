@@ -3,8 +3,8 @@
 ### Alias
 ```
 advancedmachines
-am
 advm
+am
 ```
 
 ### Subcommands
