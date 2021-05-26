@@ -1,4 +1,4 @@
-## Commands
+## Commands and permissions
 
 ### Alias
 ```
