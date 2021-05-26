@@ -4,12 +4,13 @@ Welcome to the AdvancedMachines wiki!
 
 AdvancedMachines is a Spigot plugin that provides machines to automate most of the tasks done by players.
 
-1) Admin: Setup
-2) Admin: Commands and permissions
-3) Admin: Recipes
+[1) Admins: Setup](https://github.com/Flo0/AdvancedMachinesWiki/wiki/Admins:-Setup)
+2) Admins: Configuration ``[WIP]``
+[3) Admins: Commands and permissions](https://github.com/Flo0/AdvancedMachinesWiki/wiki/Admins:-Commands-and-permissions)
+[4) Admins: Recipes](https://github.com/Flo0/AdvancedMachinesWiki/wiki/Admins:-Recipes)
 
-4) User: General usage
-5) User: Machines
+5) User: General usage ``[WIP]``
+6) User: Machines ``[WIP]``
     - Cobble Generator
     - Block Breaker
     - Block Placer
@@ -21,5 +22,5 @@ AdvancedMachines is a Spigot plugin that provides machines to automate most of t
     - Arrow Turret
     - Item Duct
 
-6) Developer: API
-7) Developer: Creating new machines
+7) Developer: API ``[WIP]``
+8) Developer: Creating new machines ``[WIP]``
