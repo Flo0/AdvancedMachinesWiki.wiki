@@ -1,4 +1,4 @@
-![Logo](https://www.spigotmc.org/attachments/cooltext336251459526084-png.459603/)
+![Logo](https://i.imgur.com/UutBptf.png)
 
 Welcome to the AdvancedMachines wiki!
 
